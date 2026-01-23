@@ -1,10 +1,12 @@
 # imagen-upscaling
-bash script to upscale images using google's **imagen-4.0-upscale-preview** upscaling model.
+bash script to upscale images using google's **imagen-4.0-upscale-preview** upscaling model. 
 
 ## Prerequisites
 
 1. Have a Google Cloud account with Vertex AI enabled.
 2. Have **google-cloud-sdk** installed and authenticated (`gcloud auth login`).
+
+    If you don't have the SDK installed yet, you can refer to the [gcloud SDK installation guide](https://docs.cloud.google.com/sdk/docs/install-sdk?hl=en)
 
 ## How to use it
 
