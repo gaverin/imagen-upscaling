@@ -21,6 +21,19 @@ bash script to upscale images using google's **imagen-4.0-upscale-preview** upsc
 ./upscale-request.sh --input-uri="YOUR_INPUT_URI" --output-uri="YOUR_OUTPUT_URI" --factor=2
 ```
 
+## Prompt file
+
+The script automatically reads the prompt from `prompt.txt`. You should personalize the prompt to match your specific image for the best upscaling results and I suggest using an LLM.
+- **No Quotes**: Do not wrap your prompt in double quotes.
+- **Comments**: Lines starting with # (and blank lines) are ignored.
+- **Multi-prompt Management**: You can save multiple prompts in the same file as long as you comment out the ones you aren't using with #.
+
+### Example
+This is the prompt I used to upscale a high-contrast circular logo with text:
+```
+High-resolution vector-style upscale of a circular logo. Maintain perfectly smooth circular borders, crisp white typography, and flat, solid red and green colors. Ensure the edges of the carnation and the small icon at the bottom remain sharp and clean. Absolutely no digital noise or painterly texture.
+```
+
 ## Options
 
 The script supports the following arguments
@@ -36,7 +49,7 @@ The script supports the following arguments
 
 ## Important notes
 
-1. **Regional Availability**: As of January 2026, this model is currently only available in the `us-central1 zone`.
-2. **Prompt Customization**: You should probably personalize the prompt to match your specific image for the best upscaling results. Check prompts.txt for the prompt I used to upscale a high-contrast circular logo with text
-3. **Documentation**: For more details on parameters and model behavior, refer to the [Vertex AI Image Upscaling Documentation](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/upscale-image?hl=en).
-4. **Output Resolution**: The final output resolution of the image after applying the upscale factor must not exceed 17 megapixels.
+1. **Output Resolution**: The final output resolution of the image after applying the upscale factor must not exceed 17 megapixels.
+2. **Debugging**: check the `request.json` to see all the parameters being used.
+3. **Regional Availability**: As of January 2026, this model is currently only available in the `us-central1 zone`. 
+4. **Documentation**: For more details on parameters and model behavior, refer to the [Vertex AI Image Upscaling Documentation](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/upscale-image?hl=en).

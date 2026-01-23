@@ -1,0 +1,3 @@
+# High-resolution vector-style upscale of a circular logo. Maintain perfectly smooth circular borders, crisp white typography, and flat, solid red and green colors. Ensure the edges of the carnation and the small icon at the bottom remain sharp and clean. Absolutely no digital noise or painterly texture.
+
+Upscale the image

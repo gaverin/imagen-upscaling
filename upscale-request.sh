@@ -4,6 +4,8 @@
 ZONE="us-central1"
 FACTOR="2"
 PROJECT_ID=$(gcloud config get-value project 2>/dev/null)
+PROMPT_FILE="prompt.txt"
+WATERMARK="true"
 
 #Parse Arguments
 while [[ $# -gt 0 ]]; do
@@ -24,12 +26,15 @@ if [[ -z "$PROJECT_ID" || -z "$INPUT_URI" || -z "$OUTPUT_URI" ]]; then
   exit 1
 fi
 
+#Extract prompt from file (ignoring comment lines starting with #)
+PROMPT=$(grep -v -e '^#' -e '^$' "$PROMPT_FILE")
+
 #Generate JSON
 cat << EOF > request.json
 {
   "instances": [
     {
-      "prompt": "Upscale the image",
+      "prompt": "$PROMPT",
       "image": {
         "gcsUri": "$INPUT_URI"
       }
