@@ -16,9 +16,9 @@ bash script to upscale images using google's **imagen-4.0-upscale-preview** upsc
 
     Your URIs should be something like `gs://BUCKET_NAME/INPUT_FOLDER/IMAGE` and `gs://BUCKET_NAME/OUTPUT_FOLDER`
 
-3. Run the `upscale-request.sh` script with your URIs:
+3. Run the `upscale.sh` script with your URIs:
 ```
-./upscale-request.sh --input-uri="YOUR_INPUT_URI" --output-uri="YOUR_OUTPUT_URI" --factor=2
+./upscale.sh --input-uri="YOUR_INPUT_URI" --output-uri="YOUR_OUTPUT_URI" --factor=2
 ```
 
 ## Prompt file
