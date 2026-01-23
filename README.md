@@ -39,3 +39,4 @@ The script supports the following arguments
 1. **Regional Availability**: As of January 2026, this model is currently only available in the `us-central1 zone`.
 2. **Prompt Customization**: You should probably personalize the prompt to match your specific image for the best upscaling results. Check prompts.txt for the prompt I used to upscale a high-contrast circular logo with text
 3. **Documentation**: For more details on parameters and model behavior, refer to the [Vertex AI Image Upscaling Documentation](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/upscale-image?hl=en).
+4. **Output Resolution**: The final output resolution of the image after applying the upscale factor must not exceed 17 megapixels.
