@@ -1,5 +1,5 @@
 # imagen-upscaling
-bash script to upscale images using google's **imagen-4.0-upscale-preview** upscaling model. 
+bash script to upscale images using google's **imagen-4.0-upscale-preview** model. 
 
 ## Prerequisites
 
@@ -10,7 +10,7 @@ bash script to upscale images using google's **imagen-4.0-upscale-preview** upsc
 
 ## How to use it
 
-1. You need to create a bucket in Cloud Storage and to be able to upload and retrieve images. You can create two folders inside your bucket, e.g. `input-images` & `upscaled-images`.
+1. You need to create a bucket in Cloud Storage to be able to upload and retrieve images. You can create two folders inside your bucket, e.g. `input-images` & `upscaled-images`.
 
 2. Upload the image in the input folder and copy it's gsutil URI. Then copy the gsutil URI of the output folder.
 
